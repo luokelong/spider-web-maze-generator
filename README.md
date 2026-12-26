@@ -1,5 +1,8 @@
 # Spider Web Maze Generator
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize difficulty, trapped critter, story text & themes
 
 Create charming, solvable spider web mazes for kids in seconds right from your browser—no design tools required. **Spider Web Maze Generator** builds organic, storybook-style spider web puzzles with a trapped critter at the center, a napping spider along the upper-left silk strand, editable story prompts, an optional printable Answer Key, and four curated print themes ready for crisp US Letter or A4 vector PDF export.
