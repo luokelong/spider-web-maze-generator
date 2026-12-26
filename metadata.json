@@ -1,0 +1,6 @@
+{
+  "name": "Spider Web Maze Generator",
+  "description": "Customize difficulty, trapped critter, story text & themes for printable 100% vector spider web mazes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
